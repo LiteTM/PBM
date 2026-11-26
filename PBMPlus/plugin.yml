@@ -1,0 +1,18 @@
+name: PBMPlus
+main: pbm\PBM
+version: 0.2.0-beta
+api: 5.0.0
+author: phrqndy
+description: "[BETA] PBM+ (PocketMine Behaviour Model): learning duel bots for Sumo, Classic and Midfight. Standalone, safe to remove."
+
+commands:
+  pbm:
+    description: "[BETA] PBM+ duel bot"
+    usage: "/pbm | /pbm duel [sumo|classic|midfight] | /pbm pause | /pbm delete | /pbm debug"
+    aliases: [bot]
+    permission: pbm.command
+
+permissions:
+  pbm.command:
+    description: Use PBM+ duel bots (BETA)
+    default: op
